@@ -65,8 +65,78 @@
     <a href="https://advent.hackclub.com/">Advent 2026</a>
 </footer>
 
-<script type="module" src="script.js"></script>
+<dialog id="wish-dialog">
 
+    <form id="wish-form">
+
+        <h2>A little Christmas wish</h2>
+
+        <p>Pick something to hang on the tree.</p>
+
+        <div class="picker">
+
+            <label>
+                <input type="radio" name="ornament"
+                value="candy-cane-red" checked>
+                <img src="assets/candy-cane-red.png" alt="Red candy cane">
+            </label>
+
+            <label>
+                <input type="radio" name="ornament"
+                value="candy-cane-green">
+                <img src="assets/candy-cane-green.png" alt="Green candy cane">
+            </label>
+
+            <label>
+                <input type="radio" name="ornament"
+                value="snowflake-a">
+                <img src="assets/snowflake-a.png" alt="Snowflake">
+            </label>
+
+            <label>
+                <input type="radio" name="ornament"
+                value="gingerbread-man">
+                <img src="assets/gingerbread-man.png" alt="Gingerbread">
+            </label>
+
+            <label>
+                <input type="radio" name="ornament"
+                value="sock-red">
+                <img src="assets/sock-red.png" alt="Stocking">
+            </label>
+
+        </div>
+
+        <label for="name">From</label>
+        <input id="name" maxlength="40" required>
+
+        <label for="message">Your wish</label>
+        <textarea id="message" rows="4" maxlength="300" required></textarea>
+
+        <button class="primary" type="submit">
+            Hang it on the tree
+        </button>
+
+        <button id="cancel" type="button">Cancel</button>
+
+    </form>
+
+</dialog>
+
+
+<dialog id="read-dialog">
+
+    <img id="read-ornament" alt="">
+
+    <h2 id="read-name"></h2>
+    <p id="read-message"></p>
+
+    <button class="primary" id="close-wish">
+        Close letter
+    </button>
+
+</dialog>
+<script type="module" src="script.js"></script>
 </body>
 </html>
 

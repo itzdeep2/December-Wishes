@@ -270,3 +270,63 @@ width: 85px;
 right: 0;
 }
 }
+
+dialog {
+width: min(420px, 90%);
+background: #f5efdf;
+color: #41382b;
+border: 1px solid #bba783;
+border-radius: 9px;
+padding: 24px;
+text-align: center;
+}
+
+dialog::backdrop {
+background: #09131dbb;
+}
+
+form {
+display: flex;
+flex-direction: column;
+gap: 12px;
+}
+
+input, textarea {
+padding: 10px;
+font: inherit;
+border: 1px solid #cabca4;
+border-radius: 5px;
+}
+
+.picker {
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 5px;
+}
+
+.picker img {
+width: 54px;
+image-rendering: pixelated;
+}
+
+.picker label {
+cursor: pointer;
+}
+
+#read-ornament {
+width: 90px;
+image-rendering: pixelated;
+}
+
+#read-message {
+overflow-wrap: anywhere;
+white-space: pre-wrap;
+}
+
+#cancel {
+border: none;
+background: transparent;
+cursor: pointer;
+padding: 8px;
+}
